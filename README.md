@@ -1,4 +1,4 @@
-<img src="./cover.svg" width="100%" alt="Nexaris — QORVYX. Animated engineering plan with CCTV, access control, structured cabling, power, intrusion alarm, background audio, integrated layers and documentation.">
+<img src="./nexaris.svg" width="100%" alt="Nexaris — QORVYX. Animated engineering plan with CCTV, access control, structured cabling, power, intrusion alarm, background audio, integrated layers and documentation.">
 
 ## Building QORVYX
 
