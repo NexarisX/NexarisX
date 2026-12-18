@@ -1,20 +1,44 @@
-<img src="./cover.svg" width="100%" alt="Serhii, architect and engineer. An orange line connects camera CAM‑01 to switch SW‑01 in the network rack.">
+<img src="./cover.svg" width="100%" alt="Nexaris — QORVYX. Animated engineering plan with CCTV, access control, structured cabling, power, intrusion alarm, background audio, integrated layers and documentation.">
 
-## QORVYX
+## Building QORVYX
 
-The orange line links `CAM‑01` to `SW‑01`. I need the cable length for the estimate, a label for the installer and a port number for the switch.
+I'm Nexaris, an architect and engineer developing a browser-based workspace for engineering systems. QORVYX brings floor plans, equipment, cable routing, cabinet connections and project documentation into a single workflow.
 
-I’m building **QORVYX** to keep those details tied to the floor plan. I can place cameras, route cables and export the equipment list and cable schedule right from my browser.
+[**Launch QORVYX**](https://qorvyx.pages.dev/systems/) &nbsp; · &nbsp; [Try the CCTV editor](https://qorvyx.pages.dev/editor/?mode=cctv)
 
-[**Open CCTV editor ↗**](https://qorvyx.pages.dev/editor/?mode=cctv) &nbsp; · &nbsp; [All systems](https://qorvyx.pages.dev/systems/)
+### Engineering disciplines
+
+| System | Design workflow |
+|:---|:---|
+| CCTV | Camera locations, cable routes and switch-port connections |
+| Access control | Readers, locks, controllers and controlled entry points |
+| Structured cabling | RJ45 outlets, Wi-Fi, patch panels and network cabinets |
+| Electrical power | Outlets, lighting, distribution boards and power cables |
+| Intrusion alarm | Detectors, control panels and device connections |
+| Background audio | Loudspeakers, amplifiers and audio circuits |
+| Integrated design | Shared plans, dedicated system layers and documentation |
+
+**From plans to deliverables** — Import plans, set the scale, place equipment, design cable routes, identify connections, generate equipment and cable schedules, and export project documentation.
+
+Fire protection is a planned module. The animation illustrates the design workflow.
 
 <details>
 <summary>Українською</summary>
 
-Помаранчева лінія з’єднує камеру `CAM‑01` з комутатором `SW‑01`. Для кошторису мені потрібна довжина кабелю, для монтажу — його маркування, а для підключення в шафі — номер порту.
+Я Nexaris, архітектор та інженер, який розробляє QORVYX — браузерне середовище для проєктування інженерних систем. Платформа об’єднує роботу з планами, обладнанням, кабельними трасами, комутаційними шафами та документацією.
 
-Я створюю **QORVYX**, щоб усі ці дані були прив’язані до плану. Просто в браузері я можу розставити камери, прокласти траси до комутатора й вивантажити специфікацію обладнання та кабельний журнал.
+- **Відеоспостереження** — камери, кабельні траси й підключення до портів комутаторів.
+- **СКУД** — зчитувачі, замки, контролери та точки проходу.
+- **СКС** — розетки RJ45, Wi-Fi, патч-панелі й мережеві шафи.
+- **Електропостачання** — розетки, світильники, електрощити та силові кабелі.
+- **Охоронна сигналізація** — датчики, централі та зв’язки пристроїв.
+- **Фонове озвучення** — гучномовці, підсилювачі та кабельні лінії.
+- **Комплексне проєктування** — спільні плани, окремі шари систем і документація.
 
-[**Редактор CCTV ↗**](https://qorvyx.pages.dev/editor/?mode=cctv) &nbsp; · &nbsp; [Усі системи](https://qorvyx.pages.dev/systems/)
+Імпорт планів, встановлення масштабу, розміщення обладнання, побудова трас, маркування, специфікації, кабельні журнали та експорт документації.
+
+Протипожежний захист — запланований модуль. Анімація ілюструє процес проєктування.
+
+[**Відкрити QORVYX**](https://qorvyx.pages.dev/systems/) &nbsp; · &nbsp; [Редактор CCTV](https://qorvyx.pages.dev/editor/?mode=cctv)
 
 </details>
